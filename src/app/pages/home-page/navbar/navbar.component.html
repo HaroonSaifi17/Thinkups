@@ -5,7 +5,7 @@
   >
     <div class="animate_up">
       <a href="#home"
-        ><img class="h-[35px] pt-2" src="/assets/logo2.png" alt=""
+        ><img class="h-[35px] pt-2" src="/assets/logo2.png" alt="Thinkups home"
       /></a>
     </div>
     <div
@@ -34,10 +34,10 @@
       </button>
     </div>
     <div class="ml-2 block sm:hidden h-[30px] aspect-square my-auto z-10">
-      <a (click)="toggleClass(list)"  class="flex flex-col justify-around items-end h-full w-full">
+      <button type="button" aria-label="Navigation menu" [attr.aria-expanded]="navStatus" (click)="toggleClass(list)"  class="flex flex-col justify-around items-end h-full w-full">
         <div [class.open1]="navStatus" class="h-[5px] w-full  bg-gray-700 rounded-full duration-300"></div>
           <div [class.open2]="navStatus" class="h-[5px] w-2/3 bg-gray-700 rounded-full duration-300"></div>
-      </a>
+      </button>
     </div>
   </nav>
 </div>
