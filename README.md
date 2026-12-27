@@ -4,7 +4,7 @@
 
 A creative studio landing page with animated navigation and a responsive hero.
 
-![Thinkups preview](screenshots/homepage.jpeg)
+![Thinkups preview](docs/preview.jpg)
 
 ## Getting started
 
