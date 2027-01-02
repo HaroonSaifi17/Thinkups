@@ -1,14 +1,19 @@
-import { Directive, ElementRef, OnInit } from '@angular/core'
+import { Directive, ElementRef, OnDestroy, OnInit } from '@angular/core'
 
 @Directive({
   selector: '[appScrollEffect]',
 })
-export class ScrollEffectDirective implements OnInit {
+export class ScrollEffectDirective implements OnInit, OnDestroy {
   constructor(private element: ElementRef) { }
 
   private intersectionObserver?: IntersectionObserver
 
+  ngOnDestroy() {
+    this.intersectionObserver?.disconnect()
+  }
+
   ngOnInit() {
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const options = {
       rootMargin: '0px 0px -200px 0px',
       threshold: 0,

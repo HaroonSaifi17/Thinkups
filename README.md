@@ -1,40 +1,22 @@
- # ThinkUps
+# Thinkups
 
-[![Express.js](https://img.shields.io/badge/Express.js-4.x-orange.svg)](https://expressjs.com/)
-[![Node.js](https://img.shields.io/badge/Node.js-16.x-green.svg)](https://nodejs.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Angular Version](https://img.shields.io/badge/Angular-v14-red)](https://angular.io/)
+![Angular](https://img.shields.io/badge/Angular-17425B?style=flat) ![Tailwind](https://img.shields.io/badge/Tailwind-16685F?style=flat) ![Bun](https://img.shields.io/badge/Bun-474779?style=flat)
 
-![Screenshot](screenshots/homepage.jpeg)
+A creative studio landing page with animated navigation and a responsive hero.
 
-A simple angular Website for a Client
+![Thinkups preview](docs/preview.jpg)
 
-### Setup:
+## Getting started
 
-1. **Clone the Repository:**
-   ```
-   git clone https://github.com/HaroonSaifi17/ThinkUps.git
-   ```
+Use Bun 1.5 and Node.js 16.20 for this legacy Angular 14 project.
 
-2. **Install Dependencies:**
-   ```
-   npm install
-   ```
+```sh
+bun install --frozen-lockfile
+bun run start
+```
 
-4. **Run the Server:**
-   ```
-   npm run test 
-   ```
+Open http://localhost:4200. The page is in `src/app/pages/home-page`. Registration and login are placeholders.
 
-5. **Run the Client:**
-   ```
-   ng serve
-   ```
+Run `bun run build` to create a production build.
 
-### Contribution:
-
-Contributions are welcome! Feel free to submit pull requests or open issues for any suggestions, bug fixes, or improvements.
-
-### License:
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+[License](LICENSE)
